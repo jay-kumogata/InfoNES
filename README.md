@@ -88,6 +88,7 @@ InfoNES has been ported to various platforms.
 |A Virtual platform<br> with the standard RISC-V processor|Zdenek Prikryl and Pavel Snobl|[Paper](https://riscv-europe.org/summit/2025/media/proceedings/2025-05-13-RISC-V-Summit-Europe-P2.1.01-PRIKRYL-abstract.pdf)<br>[Poster](https://riscv-europe.org/summit/2025/media/proceedings/2025-05-13-RISC-V-Summit-Europe-P2.1.01-PRIKRYL-poster.pdf)|
 |[PicoCalc](https://www.clockworkpi.com/picocalc)|FuyukiYoneyama|[Github](https://github.com/FuyukiYoneyama/Picocalc_NESco)<br>[Twitter](https://x.com/YoneyamaFuyuki/status/2053446714808565929)|
 |[TI-nspire CX II calculators](https://education.ti.com/en/products/calculators/graphing-calculators/ti-nspire-cx-ii-cx-ii-cas)|Malik Idrees Hasan Khan|[Github](https://github.com/mihkeymouse/NesNspire)<br>[hackster](https://www.hackster.io/malikidreeshasankhan/nesnspire-nes-emulator-for-ti-nspire-cx-ii-calculators-2ee0ad)|
+|XMOS XCORE.AI (XK-EVK-XU316-AIV with GamePi13)|Ross Owen|[Port](https://github.com/xross/sw_xnes)<br>[InfoNES fork](https://github.com/xross/InfoNES)|
 
 ## Disclaimer
 InfoNES is freeware. There is no guarantee. 
